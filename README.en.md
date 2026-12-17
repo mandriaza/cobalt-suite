@@ -1,5 +1,7 @@
 [Português](README.md) | **English**
 
+<p align="center"><img src="docs/banner.svg" alt="Cobalt Suite"></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-game_server-CE422B" alt="Rust">
   <img src="https://img.shields.io/badge/Carbon-plugins-5AD51B" alt="Carbon">

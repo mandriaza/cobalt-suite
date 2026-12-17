@@ -1,6 +1,6 @@
 **Português** | [English](README.en.md)
 
-<p align="center"><img src="docs/banner.png" width="100%" alt="Suíte Cobalt"></p>
+<p align="center"><img src="docs/banner.svg" alt="Suíte Cobalt"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-servidor_de_jogo-CE422B" alt="Rust">
