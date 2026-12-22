@@ -40,8 +40,9 @@ Plugins em C# para servidores de **Rust** com **Carbon**. Cada um funciona sozin
 | **Cobalt Admin** | Jogadores, denúncias, punições e papéis | 0.1.0 |
 | **Cobalt Chat** | Títulos, filtro, avisos e mensagens privadas | 0.1.0 |
 | **Cobalt Passe** | Passe de temporada, missões e prêmio diário | 0.1.0 |
+| **Cobalt Eventos** | Satélite de carga, chefe e comboio blindado no mapa | 0.1.0 |
 
-**Em desenvolvimento:** Cobalt Eventos (comboio, satélite e chefe) e Cobalt Bases (bases inimigas para invadir).
+**Em desenvolvimento:** Cobalt Bases (bases inimigas para invadir).
 
 **Estado:** cada versão passa no autoteste num servidor de Rust com Carbon. O teste com jogadores ainda não foi feito.
 
@@ -67,7 +68,7 @@ Telas desenhadas a partir do que cada plugin envia ao jogo, com dados de exemplo
 
 ## Roteiro
 
-1. Concluir Eventos e Bases.
+1. Concluir o Cobalt Bases.
 2. Teste no jogo com a suíte completa.
 
 ## Autor
