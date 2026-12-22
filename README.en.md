@@ -26,7 +26,7 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 | **Cobalt Economia** | Server money: accounts, transfers and statements | 0.6.2 |
 | **Cobalt Skills** | Skill trees with XP, levels, missions and bonuses | 0.2.18 |
 | **Cobalt Mochila** | Backpack that opens as a native game container | 0.4.2 |
-| **Cobalt Skins** | Skin changer, sets and automatic apply | 0.2.2 |
+| **Cobalt Skins** | Skin changer, sets, lock center, requests and building | 0.3.0 |
 | **Cobalt Stacks** | Stack size by item, category, group and place | 0.2.4 |
 | **Cobalt Statistics** | Per-player statistics and ranking | 1.2.2 |
 | **Cobalt Image Library** | Image library by URL, with a cache that survives restarts | 0.3.2 |
