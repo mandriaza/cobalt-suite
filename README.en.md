@@ -19,26 +19,26 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 
 | Plugin | What it does | Version |
 |---|---|---|
-| **Cobalt Kits** | Kits with cooldown, use limits, levels and VIP access | 0.45.6 |
+| **Cobalt Kits** | Kits with cooldown, use limits, levels and VIP access | 0.45.7 |
 | **Cobalt Menu** | Server menu: rules, commands, VIP, wipe, links and the other plugins in one window | 0.15.6 |
 | **Cobalt HUD** | On-screen information for the player: events, clock, balance and notices | 1.8.2 |
-| **Cobalt Loja** | Server shop with buying, selling and a player market | 0.4.2 |
+| **Cobalt Loja** | Server shop with buying, selling and a player market | 0.4.3 |
 | **Cobalt Economia** | Server money: accounts, transfers and statements | 0.6.2 |
-| **Cobalt Skills** | Skill trees with XP, levels, missions and bonuses | 0.2.17 |
+| **Cobalt Skills** | Skill trees with XP, levels, missions and bonuses | 0.2.18 |
 | **Cobalt Mochila** | Backpack that opens as a native game container | 0.4.2 |
 | **Cobalt Skins** | Skin changer, sets and automatic apply | 0.2.2 |
-| **Cobalt Stacks** | Stack size by item, category, group and place | 0.2.3 |
-| **Cobalt Statistics** | Per-player statistics and ranking | 1.2.1 |
+| **Cobalt Stacks** | Stack size by item, category, group and place | 0.2.4 |
+| **Cobalt Statistics** | Per-player statistics and ranking | 1.2.2 |
 | **Cobalt Image Library** | Image library by URL, with a cache that survives restarts | 0.3.2 |
-| **Cobalt Teleporte** | Homes, friends and server warps | 0.1.0 |
+| **Cobalt Teleporte** | Homes, friends and server warps | 0.1.1 |
 | **Cobalt PVE** | Damage and loot rules, zones and PVP schedule | 0.1.0 |
 | **Cobalt NPC** | Enemies with templates, posts, patrols and bosses | 0.1.1 |
 | **Cobalt Construção** | Upgrade, remove and self-closing doors | 0.1.1 |
-| **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.0 |
+| **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.1 |
 | **Cobalt Fornalha** | Faster furnaces, automatic splitting and pocket recycler | 0.1.0 |
 | **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.1 |
 | **Cobalt Admin** | Players, reports, punishments and roles | 0.1.0 |
-| **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.1 |
+| **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.2 |
 | **Cobalt Passe** | Season pass, missions and daily reward | 0.1.0 |
 | **Cobalt Eventos** | Cargo satellite, boss and armored convoy on the map | 0.1.0 |
 
