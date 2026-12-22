@@ -41,8 +41,7 @@ Plugins em C# para servidores de **Rust** com **Carbon**. Cada um funciona sozin
 | **Cobalt Chat** | Títulos, filtro, avisos e mensagens privadas | 0.1.2 |
 | **Cobalt Passe** | Passe de temporada, missões e prêmio diário | 0.1.0 |
 | **Cobalt Eventos** | Satélite de carga, chefe e comboio blindado no mapa | 0.1.0 |
-
-**Em desenvolvimento:** Cobalt Bases (bases inimigas para invadir).
+| **Cobalt Bases** | Bases inimigas para invadir, com gerador próprio, importador do CopyPaste, chefe e ondas | 0.1.0 |
 
 **Estado:** cada versão passa no autoteste num servidor de Rust com Carbon. O teste com jogadores ainda não foi feito.
 
@@ -65,11 +64,11 @@ Telas desenhadas a partir do que cada plugin envia ao jogo, com dados de exemplo
 <p align="center"><img src="docs/screenshots/clas.png" width="840" alt="Clãs: membros e cargos"><br><sub>Clãs: membros e cargos</sub></p>
 <p align="center"><img src="docs/screenshots/pve.png" width="840" alt="PVE: zonas do servidor"><br><sub>PVE: zonas do servidor</sub></p>
 <p align="center"><img src="docs/screenshots/teleporte.png" width="840" alt="Teleporte: casas salvas"><br><sub>Teleporte: casas salvas</sub></p>
+<p align="center"><img src="docs/screenshots/bases.png" width="840" alt="Bases: lista de bases inimigas no mapa"><br><sub>Bases: lista de bases inimigas no mapa</sub></p>
 
 ## Roteiro
 
-1. Concluir o Cobalt Bases.
-2. Teste no jogo com a suíte completa.
+1. Teste no jogo com a suíte completa.
 
 ## Autor
 

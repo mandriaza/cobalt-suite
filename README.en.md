@@ -41,8 +41,7 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 | **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.2 |
 | **Cobalt Passe** | Season pass, missions and daily reward | 0.1.0 |
 | **Cobalt Eventos** | Cargo satellite, boss and armored convoy on the map | 0.1.0 |
-
-**In development:** Cobalt Bases (enemy bases to raid).
+| **Cobalt Bases** | Enemy bases to raid, with built-in blueprint generator, CopyPaste importer, boss and waves | 0.1.0 |
 
 **Status:** every version passes its self-test on a Rust server with Carbon. It has not been tested with players yet.
 
@@ -65,11 +64,11 @@ Drawn from what each plugin sends to the game, with sample data. Screens shown i
 <p align="center"><img src="docs/screenshots/clas.png" width="840" alt="Clans: members and roles"><br><sub>Clans: members and roles</sub></p>
 <p align="center"><img src="docs/screenshots/pve.png" width="840" alt="PVE: server zones"><br><sub>PVE: server zones</sub></p>
 <p align="center"><img src="docs/screenshots/teleporte.png" width="840" alt="Teleport: saved homes"><br><sub>Teleport: saved homes</sub></p>
+<p align="center"><img src="docs/screenshots/bases.png" width="840" alt="Bases: enemy bases on the map"><br><sub>Bases: enemy bases on the map</sub></p>
 
 ## Roadmap
 
-1. Finish Cobalt Bases.
-2. In-game test with the complete suite.
+1. In-game test with the complete suite.
 
 ## Author
 
