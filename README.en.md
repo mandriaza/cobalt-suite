@@ -11,44 +11,63 @@
 
 # Cobalt Suite
 
-A set of C# plugins for **Rust** servers running **Carbon**, built for the Cobalt PVE server. Every plugin has a **full in-game editor** (screens and commands), texts in **Portuguese and English**, and a focus on performance: nothing is allowed to hurt server FPS.
+C# plugins for **Rust** servers running **Carbon**. Each one works on its own, and together they complete each other: the shop uses the Economia money, screens become Menu tabs, notices go to the HUD. All of them have a **full in-game editor** and texts in **Portuguese and English**.
 
-> This page is the suite's showcase. The plugin code is private for now.
+> This page is the suite showcase. The plugin code is private for now.
 
 ## Plugins
 
-| Plugin | What it does | Stage |
+| Plugin | What it does | Version |
 |---|---|---|
-| **Cobalt Kits** | Kits with cooldowns, usage limits, VIP access and its own in-game screen | In use (v0.32) |
-| **Cobalt Image Library** | URL image library: download queue, cache that survives restarts and an ImageLibrary-compatible API | In development (v0.1) |
-| **Cobalt Menu** | Server menu: rules, commands, VIP, wipe and links in a single window | In development (v0.2) |
-| **Cobalt HUD** | Always-on information on the player's screen | Planned |
-| **Cobalt Visualizer** | Tool that draws, outside the game, the UI a plugin sends to Rust, so screens can be reviewed with nobody connected | Internal tool |
+| **Cobalt Kits** | Kits with cooldown, use limits, levels and VIP access | 0.45.6 |
+| **Cobalt Menu** | Server menu: rules, commands, VIP, wipe, links and the other plugins in one window | 0.15.6 |
+| **Cobalt HUD** | On-screen information for the player: events, clock, balance and notices | 1.8.2 |
+| **Cobalt Loja** | Server shop with buying, selling and a player market | 0.4.2 |
+| **Cobalt Economia** | Server money: accounts, transfers and statements | 0.6.2 |
+| **Cobalt Skills** | Skill trees with XP, levels, missions and bonuses | 0.2.17 |
+| **Cobalt Mochila** | Backpack that opens as a native game container | 0.4.2 |
+| **Cobalt Skins** | Skin changer, sets and automatic apply | 0.2.2 |
+| **Cobalt Stacks** | Stack size by item, category, group and place | 0.2.3 |
+| **Cobalt Statistics** | Per-player statistics and ranking | 1.2.1 |
+| **Cobalt Image Library** | Image library by URL, with a cache that survives restarts | 0.3.2 |
+| **Cobalt Teleporte** | Homes, friends and server warps | 0.1.0 |
+| **Cobalt PVE** | Damage and loot rules, zones and PVP schedule | 0.1.0 |
+| **Cobalt NPC** | Enemies with templates, posts, patrols and bosses | 0.1.0 |
+| **Cobalt Construção** | Upgrade, remove and self-closing doors | 0.1.0 |
+| **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.0 |
+| **Cobalt Fornalha** | Faster furnaces, automatic splitting and pocket recycler | 0.1.0 |
+| **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.0 |
+| **Cobalt Admin** | Players, reports, punishments and roles | 0.1.0 |
+| **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.0 |
 
-## How the suite is built
+**In development:** Cobalt Passe (season pass, missions and daily reward), Cobalt Eventos (convoy, satellite and boss) and Cobalt Bases (enemy bases to raid).
 
-- **Same interface everywhere:** shared visual base, grid, colors and buttons, reviewed against the Apple HIG before each screen reaches the game.
-- **Mockup first:** every screen starts as an HTML mockup, goes through review and only then becomes code.
-- **Visualizer:** screens are drawn and checked outside the game with test profiles (player, VIP, moderator, admin).
-- **Every command in two languages:** Portuguese and English names.
-- **Performance:** timers only while a screen is open, game hooks do minimal work and disk writes are batched.
-- **Every release reviewed:** README, commands and screenshots updated together.
+**Status:** every version passes its self-test on a Rust server with Carbon. It has not been tested with players yet.
 
-## Cobalt Kits in pictures
+## How the suite is made
 
-The screens below come from the HTML mockup, with the same measurements as the plugin's screen.
+- **Same interface everywhere:** same visual base, grid, colors and buttons.
+- **Screens checked** at 1366x768, 1920x1080 and 2560x1440 before each version.
+- **Every command in two languages:** a Portuguese and an English name.
+- **Performance:** timers only while a screen is open, minimal work in game hooks and batched disk writes.
+- **No required dependencies:** third-party plugins are optional.
+- **Full manual** for each plugin, in Portuguese and English.
 
-<p align="center"><img src="docs/screenshots/lista-kits.png" width="840" alt="Kits screen with the list on the left and the kit detail on the right"></p>
-<p align="center"><img src="docs/screenshots/kit-em-espera.png" width="840" alt="Kits screen right after claiming a kit, with the cooldown countdown"></p>
-<p align="center"><img src="docs/screenshots/categorias.png" width="840" alt="Kits screen with category tabs"></p>
+## Screenshots
+
+Drawn from what each plugin sends to the game, with sample data. Screens shown in Portuguese.
+
+<p align="center"><img src="docs/screenshots/kits.png" width="840" alt="Kits: list, items and kit level"><br><sub>Kits: list, items and kit level</sub></p>
+<p align="center"><img src="docs/screenshots/skills.png" width="840" alt="Skills: skill tree"><br><sub>Skills: skill tree</sub></p>
+<p align="center"><img src="docs/screenshots/veiculos.png" width="840" alt="Vehicles: the player garage"><br><sub>Vehicles: the player garage</sub></p>
+<p align="center"><img src="docs/screenshots/clas.png" width="840" alt="Clans: members and roles"><br><sub>Clans: members and roles</sub></p>
+<p align="center"><img src="docs/screenshots/pve.png" width="840" alt="PVE: server zones"><br><sub>PVE: server zones</sub></p>
+<p align="center"><img src="docs/screenshots/teleporte.png" width="840" alt="Teleport: saved homes"><br><sub>Teleport: saved homes</sub></p>
 
 ## Roadmap
 
-1. Cobalt Kits: final in-game test.
-2. Cobalt Image Library and Cobalt Menu: finish screens and test.
-3. Cobalt HUD: get off the ground.
-4. Cobalt Statistics: per-player statistics for the suite.
-5. Web editor for the whole suite (after the in-game editor).
+1. Finish Passe, Eventos and Bases.
+2. In-game test with the complete suite.
 
 ## Author
 
