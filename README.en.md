@@ -32,13 +32,13 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 | **Cobalt Image Library** | Image library by URL, with a cache that survives restarts | 0.3.2 |
 | **Cobalt Teleporte** | Homes, friends and server warps | 0.1.0 |
 | **Cobalt PVE** | Damage and loot rules, zones and PVP schedule | 0.1.0 |
-| **Cobalt NPC** | Enemies with templates, posts, patrols and bosses | 0.1.0 |
-| **Cobalt Construção** | Upgrade, remove and self-closing doors | 0.1.0 |
+| **Cobalt NPC** | Enemies with templates, posts, patrols and bosses | 0.1.1 |
+| **Cobalt Construção** | Upgrade, remove and self-closing doors | 0.1.1 |
 | **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.0 |
 | **Cobalt Fornalha** | Faster furnaces, automatic splitting and pocket recycler | 0.1.0 |
-| **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.0 |
+| **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.1 |
 | **Cobalt Admin** | Players, reports, punishments and roles | 0.1.0 |
-| **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.0 |
+| **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.1 |
 | **Cobalt Passe** | Season pass, missions and daily reward | 0.1.0 |
 | **Cobalt Eventos** | Cargo satellite, boss and armored convoy on the map | 0.1.0 |
 
