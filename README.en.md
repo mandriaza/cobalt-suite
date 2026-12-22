@@ -39,8 +39,9 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 | **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.0 |
 | **Cobalt Admin** | Players, reports, punishments and roles | 0.1.0 |
 | **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.0 |
+| **Cobalt Passe** | Season pass, missions and daily reward | 0.1.0 |
 
-**In development:** Cobalt Passe (season pass, missions and daily reward), Cobalt Eventos (convoy, satellite and boss) and Cobalt Bases (enemy bases to raid).
+**In development:** Cobalt Eventos (convoy, satellite and boss) and Cobalt Bases (enemy bases to raid).
 
 **Status:** every version passes its self-test on a Rust server with Carbon. It has not been tested with players yet.
 
@@ -66,7 +67,7 @@ Drawn from what each plugin sends to the game, with sample data. Screens shown i
 
 ## Roadmap
 
-1. Finish Passe, Eventos and Bases.
+1. Finish Eventos and Bases.
 2. In-game test with the complete suite.
 
 ## Author
