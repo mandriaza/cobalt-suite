@@ -35,7 +35,7 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 | **Cobalt NPC** | Enemies with templates, posts, patrols and bosses | 0.1.1 |
 | **Cobalt Construção** | Upgrade, remove and self-closing doors | 0.1.1 |
 | **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.1 |
-| **Cobalt Fornalha** | Faster furnaces, automatic splitting and pocket recycler | 0.1.0 |
+| **Cobalt Fornalha** | Faster furnaces, automatic splitting and pocket recycler | 0.1.2 |
 | **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.1 |
 | **Cobalt Admin** | Players, reports, punishments and roles | 0.1.0 |
 | **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.2 |

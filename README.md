@@ -35,7 +35,7 @@ Plugins em C# para servidores de **Rust** com **Carbon**. Cada um funciona sozin
 | **Cobalt NPC** | Inimigos com modelos, postos, patrulha e chefes | 0.1.1 |
 | **Cobalt Construção** | Melhorar, remover e portas que fecham sozinhas | 0.1.1 |
 | **Cobalt Veículos** | Garagem: comprar, chamar, guardar e trancar | 0.1.1 |
-| **Cobalt Fornalha** | Forno mais rápido, divisão automática e reciclador de bolso | 0.1.0 |
+| **Cobalt Fornalha** | Forno mais rápido, divisão automática e reciclador de bolso | 0.1.2 |
 | **Cobalt Clãs** | Clãs, cargos, alianças e acesso compartilhado | 0.1.1 |
 | **Cobalt Admin** | Jogadores, denúncias, punições e papéis | 0.1.0 |
 | **Cobalt Chat** | Títulos, filtro, avisos e mensagens privadas | 0.1.2 |
