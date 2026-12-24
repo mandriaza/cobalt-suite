@@ -21,7 +21,7 @@ Plugins em C# para servidores de **Rust** com **Carbon**. Cada um funciona sozin
 |---|---|---|
 | **Cobalt Kits** | Kits com espera, limite de usos, níveis e acesso VIP | 0.45.7 |
 | **Cobalt Menu** | Menu do servidor: regras, comandos, VIP, wipe, links e as telas dos outros plugins numa janela só | 0.15.6 |
-| **Cobalt HUD** | Informações fixas na tela do jogador: eventos, relógio, saldo e avisos | 1.8.2 |
+| **Cobalt HUD** | Informações fixas na tela do jogador: eventos, relógio, saldo e avisos | 1.8.3 |
 | **Cobalt Loja** | Loja do servidor com compra, venda e mercado entre jogadores | 0.4.3 |
 | **Cobalt Economia** | Dinheiro do servidor: contas, transferências e extrato | 0.6.2 |
 | **Cobalt Skills** | Árvores de habilidades com XP, níveis, missões e bônus | 0.2.21 |
@@ -30,17 +30,17 @@ Plugins em C# para servidores de **Rust** com **Carbon**. Cada um funciona sozin
 | **Cobalt Loot** | Saque, coleta, pilhas, fornalha, reciclador, pedreira e airdrop num plugin só | 0.1.0 |
 | **Cobalt Statistics** | Estatísticas por jogador e ranking | 1.2.2 |
 | **Cobalt Image Library** | Biblioteca de imagens por URL, com cache que sobrevive ao reinício | 0.3.2 |
-| **Cobalt Teleporte** | Casas, amigos e pontos do servidor | 0.1.1 |
-| **Cobalt PVE** | Regras de dano e saque, zonas e agenda de PVP | 0.1.0 |
+| **Cobalt Teleporte** | Casas, amigos e pontos do servidor | 0.1.2 |
+| **Cobalt PVE** | Regras de dano e saque, zonas e agenda de PVP | 0.1.1 |
 | **Cobalt NPC** | Inimigos com modelos, postos, patrulha e chefes | 0.1.1 |
 | **Cobalt Construção** | Melhorar, remover e portas que fecham sozinhas | 0.1.1 |
-| **Cobalt Veículos** | Garagem: comprar, chamar, guardar e trancar | 0.1.1 |
+| **Cobalt Veículos** | Garagem: comprar, chamar, guardar e trancar | 0.1.2 |
 | **Cobalt Clãs** | Clãs, cargos, alianças e acesso compartilhado | 0.1.1 |
 | **Cobalt Admin** | Jogadores, denúncias, punições e papéis | 0.1.0 |
 | **Cobalt Chat** | Títulos, filtro, avisos e mensagens privadas | 0.1.2 |
 | **Cobalt Passe** | Passe de temporada, missões e prêmio diário | 0.1.0 |
-| **Cobalt Eventos** | Satélite de carga, chefe e comboio blindado no mapa | 0.1.0 |
-| **Cobalt Bases** | Bases inimigas para invadir, com gerador próprio, importador do CopyPaste, chefe e ondas | 0.1.0 |
+| **Cobalt Eventos** | Satélite de carga, chefe e comboio blindado no mapa | 0.1.1 |
+| **Cobalt Bases** | Bases inimigas para invadir, com gerador próprio, importador do CopyPaste, chefe e ondas | 0.1.1 |
 
 **Estado:** cada versão passa no autoteste num servidor de Rust com Carbon. O teste com jogadores ainda não foi feito.
 

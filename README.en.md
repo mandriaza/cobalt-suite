@@ -21,7 +21,7 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 |---|---|---|
 | **Cobalt Kits** | Kits with cooldown, use limits, levels and VIP access | 0.45.7 |
 | **Cobalt Menu** | Server menu: rules, commands, VIP, wipe, links and the other plugins in one window | 0.15.6 |
-| **Cobalt HUD** | On-screen information for the player: events, clock, balance and notices | 1.8.2 |
+| **Cobalt HUD** | On-screen information for the player: events, clock, balance and notices | 1.8.3 |
 | **Cobalt Loja** | Server shop with buying, selling and a player market | 0.4.3 |
 | **Cobalt Economia** | Server money: accounts, transfers and statements | 0.6.2 |
 | **Cobalt Skills** | Skill trees with XP, levels, missions and bonuses | 0.2.21 |
@@ -30,17 +30,17 @@ C# plugins for **Rust** servers running **Carbon**. Each one works on its own, a
 | **Cobalt Loot** | Loot, gathering, stacks, furnaces, recycler, quarry and airdrop in a single plugin | 0.1.0 |
 | **Cobalt Statistics** | Per-player statistics and ranking | 1.2.2 |
 | **Cobalt Image Library** | Image library by URL, with a cache that survives restarts | 0.3.2 |
-| **Cobalt Teleporte** | Homes, friends and server warps | 0.1.1 |
-| **Cobalt PVE** | Damage and loot rules, zones and PVP schedule | 0.1.0 |
+| **Cobalt Teleporte** | Homes, friends and server warps | 0.1.2 |
+| **Cobalt PVE** | Damage and loot rules, zones and PVP schedule | 0.1.1 |
 | **Cobalt NPC** | Enemies with templates, posts, patrols and bosses | 0.1.1 |
 | **Cobalt Construção** | Upgrade, remove and self-closing doors | 0.1.1 |
-| **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.1 |
+| **Cobalt Veículos** | Garage: buy, call, store and lock | 0.1.2 |
 | **Cobalt Clãs** | Clans, roles, alliances and shared access | 0.1.1 |
 | **Cobalt Admin** | Players, reports, punishments and roles | 0.1.0 |
 | **Cobalt Chat** | Titles, filter, announcements and private messages | 0.1.2 |
 | **Cobalt Passe** | Season pass, missions and daily reward | 0.1.0 |
-| **Cobalt Eventos** | Cargo satellite, boss and armored convoy on the map | 0.1.0 |
-| **Cobalt Bases** | Enemy bases to raid, with built-in blueprint generator, CopyPaste importer, boss and waves | 0.1.0 |
+| **Cobalt Eventos** | Cargo satellite, boss and armored convoy on the map | 0.1.1 |
+| **Cobalt Bases** | Enemy bases to raid, with built-in blueprint generator, CopyPaste importer, boss and waves | 0.1.1 |
 
 **Status:** every version passes its self-test on a Rust server with Carbon. It has not been tested with players yet.
 
